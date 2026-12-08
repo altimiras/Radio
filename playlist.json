@@ -770,14 +770,6 @@
       "duracion": 230.3
     },
     {
-      "titulo": "Una tía de verdad",
-      "ritmo": "Baladas",
-      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Baladas/Una%20t%C3%ADa%20de%20verdad.mp3",
-      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Una%20t%C3%ADa%20de%20verdad.jpg",
-      "letra": "",
-      "duracion": 223.2
-    },
-    {
       "titulo": "Valparaíso en la noche",
       "ritmo": "Baladas",
       "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Baladas/Valpara%C3%ADso%20en%20la%20noche.mp3",
@@ -1264,14 +1256,6 @@
       "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/La%20marcha%20incesante.jpg",
       "letra": "",
       "duracion": 193.3
-    },
-    {
-      "titulo": "Lo metieron",
-      "ritmo": "Metal",
-      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Metal/Lo%20metieron.mp3",
-      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Lo%20metieron.jpg",
-      "letra": "",
-      "duracion": 193.7
     },
     {
       "titulo": "Rabia",
@@ -1784,14 +1768,6 @@
       "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Esperando.jpg",
       "letra": "",
       "duracion": 185.9
-    },
-    {
-      "titulo": "Abuela Olga",
-      "ritmo": "Pop",
-      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Pop/Abuela%20Olga.mp3",
-      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Abuela%20Olga.jpg",
-      "letra": "",
-      "duracion": 240.1
     },
     {
       "titulo": "Atardecer",
@@ -2426,20 +2402,212 @@
       "duracion": 322.8
     },
     {
-      "titulo": "Somos Tres, Nada Más",
-      "ritmo": "Rock",
-      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Rock/Somos%20Tres%2C%20Nada%20M%C3%A1s.mp3",
-      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Somos%20Tres%2C%20Nada%20M%C3%A1s.jpg",
-      "letra": "",
-      "duracion": null
-    },
-    {
       "titulo": "Vuelvo a casa",
       "ritmo": "Rock",
       "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Rock/Vuelvo%20a%20casa.mp3",
       "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Vuelvo%20a%20casa.jpg",
       "letra": "[Intro]\n[Heavy bass riff]\n\n[Verse 1]\nCinco días en la fábrica,\nel reloj me va comiendo,\nme pagan por mi cansancio\ny se llevan mis momentos.\n\n[Pre-Chorus]\nPero cuando suena el bajo\nalgo en mí se echa a andar,\ny el peso de la semana\nse me empieza a desarmar.\n\n[Chorus]\nVuelvo a casa, vuelvo a mí,\nlejos del ruido y la prisa,\nno me falta nada aquí,\ntengo fuego, tengo vida.\n\n[Verse 2]\nMe dijeron que el progreso\nera tener siempre más,\ny hoy tengo mil cosas nuevas\ny ni un rato de paz.\n\nCorremos sin saber dónde,\nmiramos sin ver a nadie,\ny al final de cada día\nnos falta lo esencial.\n\n[Pre-Chorus]\nPero cuando suena el bajo\nalgo en mí se echa a andar,\ny el peso de la semana\nse me empieza a desarmar.\n\n[Chorus]\nVuelvo a casa, vuelvo a mí,\nlejos del ruido y la prisa,\nno me falta nada aquí,\ntengo fuego, tengo vida.\n\n[Extended instrumental interlude]\n[Hammond organ]\n\n[Bridge]\nSi me quitan lo que tengo\nno me quitan lo que soy:\nuna vieja guitarra\ny el camino hasta mi hogar.\n\n[Final Chorus]\nVuelvo a casa, vuelvo a mí,\nlejos del ruido y la prisa,\nno me falta nada aquí,\ntengo fuego, tengo vida.\n\n[Outro]\n[Heavy bass riff, fade out]",
       "duracion": 228.8
+    },
+    {
+      "titulo": "Aprender a vivir",
+      "ritmo": "Baladas",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Baladas/Aprender%20a%20vivir.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Aprender%20a%20vivir.jpg",
+      "letra": "",
+      "duracion": 302.4
+    },
+    {
+      "titulo": "Cuando te vi",
+      "ritmo": "Baladas",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Baladas/Cuando%20te%20vi.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Cuando%20te%20vi.jpg",
+      "letra": "",
+      "duracion": 269.9
+    },
+    {
+      "titulo": "El tamaño de un hombre",
+      "ritmo": "Baladas",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Baladas/El%20tama%C3%B1o%20de%20un%20hombre.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/El%20tama%C3%B1o%20de%20un%20hombre.jpg",
+      "letra": "EL TAMAÑO DE UN HOMBRE\n\n[Intro – Instrumental]\n[Mellotron strings, acoustic guitar arpeggios, órgano hammond melody]\n\n[Verse 1 – Soft male vocal]\n\n[Am] Cuando comienza el día y despierta la ciudad,\n[F] hay millones de caminos que nos toca caminar.\n[C] Cada mano que trabaja va dejando una señal,\n[G] cada sueño que perseguimos nos enseña a continuar.\n\n[Am] No hay grandeza en las palabras ni en promesas de ocasión,\n[F] ni en los títulos que cuelgan orgullosos de una pared.\n[Dm] Hay un mundo que se construye con esfuerzo y voluntad,\n[E7] y un hombre que se hace grande cuando aprende a comenzar.\n\n[Verse 2 – Gentle expressive vocal]\n\n[Am] He visto al hombre humilde levantar una montaña,\n[F] y al que tuvo todo el mundo no saber hacia dónde ir.\n[C] He visto manos cansadas construir un nuevo sueño,\n[G] y a quien perdió mil veces encontrar fuerzas para seguir.\n\n[Dm] Porque el tiempo no regala lo que cuesta conseguir,\n[Am] cada error deja una huella, cada herida una lección.\n[F] No se mide nuestra altura por los pasos que nos dan,\n[E7] sino por cuánto nos levantamos después de tropezar.\n\n[Instrumental Interlude]\n[Expressive \nórgano hammond , sweeping Mellotron strings, acoustic guitar]\n\n[Verse 3 – Gradual orchestral build]\n\n[C] Ser grande no es llegar primero ni vencer a los demás,\n[G] es mirar hacia adelante sin dejar de ser quien eres.\n[Am] Es tender una mano cuando alguien queda atrás,\n[F] es cumplir con tu palabra aunque nadie te recuerde.\n\n[Dm] Es aprender cada día, no cansarse de crecer,\n[Am] es cambiar lo que hace falta, reconocer y comprender.\n[F] Y al final de nuestra historia, cuando miremos hacia atrás,\n[E7] que nos juzguen por lo hecho, no por lo que aparentamos ser.\n\n[Bridge – Dramatic emotional swell]\n\n[F] Que no nos falte el coraje,\n[C] que no nos venza el temor,\n[Dm] que el trabajo sea el camino,\n[Am] y la conciencia nuestra voz.\n\n[F] Que podamos ser más grandes\n[C] sin hacernos superiores,\n[Dm] que el éxito no nos cambie,\n[E7] ni nos quite los valores.\n\n[Final Verse – Warm emotional male vocal]\n\n[Am] Y cuando llegue la tarde y se apaguen los talleres,\n[F] cuando el ruido de la vida se convierta en soledad,\n[C] quedará lo que sembramos en los días de trabajo,\n[G] y el orgullo de saber que dimos todo al caminar.\n\n[Dm] No hace falta ser eterno ni alcanzar la eternidad,\n[Am] basta haber dejado algo que merezca continuar.\n[F] Porque grande es quien construye sin dejar de ser humano,\n[E7] y hace un mundo un poco mejor con el trabajo de sus manos.\n\n[Outro – Extended Instrumental]\n[Mellotron strings soar, órgano hammond  the opening melody, acoustic guitar and deep bass. Gradual orchestral resolution. No vocals.]",
+      "duracion": 333.3
+    },
+    {
+      "titulo": "Mil Mañanas",
+      "ritmo": "Baladas",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Baladas/Mil%20Ma%C3%B1anas.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Mil%20Ma%C3%B1anas.jpg",
+      "letra": "[Intro – Instrumental]\n[Sweeping Mellotron strings, warm acoustic guitar arpeggios, uplifting órgano hammond  melody]\n\n[Verse 1 – Soft warm male vocal]\n\n[C] Cada mañana trae una nueva oportunidad,\n[G] una página esperando que la quieras comenzar.\n[Am] Hay caminos que nos llaman, hay mil cosas por hacer,\n[F] y una fuerza que despierta cuando quieres aprender.\n\n[C] No importa cuánto cueste, ni lo lejos que esté el sol,\n[G] cada paso que avanzamos va encendiendo el corazón.\n[Am] Con las manos y los sueños, con coraje y voluntad,\n[F] vamos construyendo juntos un mañana de verdad.\n\n[Verse 2 – Gentle rhythmic progression]\n\n[C] He conocido tantas vidas, tantas formas de luchar,\n[G] gente humilde que en silencio hizo un mundo progresar.\n[Am] Cada oficio tiene un brillo, cada esfuerzo tiene un valor,\n[F] cuando pones en lo que haces entusiasmo y corazón.\n\n[C] No hay edad para los sueños, ni fronteras que vencer,\n[G] siempre existe una ventana que nos invita a crecer.\n[Am] Y aunque cambien los caminos y nos sorprenda el azar,\n[F] siempre hay nuevas aventuras esperando más allá.\n\n[Instrumental Interlude]\n[Expressive flute solo, uplifting Mellotron strings, melodic bass]\n\n[Verse 3 – Building energy]\n\n[F] Quiero ver salir el día,\n[C] quiero verlo despertar,\n[G] quiero hacer de cada instante\n[Am] una razón para avanzar.\n\n[F] Quiero dar lo mejor mío,\n[C] quiero aprender algo más,\n[Dm] porque el mundo está esperando\n[G] y hay un mundo por conquistar.\n\n[Bridge – Full symphonic crescendo]\n\n[Am] Que la vida nos encuentre trabajando y soñando,\n[F] con las manos siempre abiertas y los ojos hacia el sol.\n[C] Que celebremos cada triunfo, cada paso, cada intento,\n[G] que la dicha de estar vivos sea nuestra inspiración.\n\n[Final Verse – Emotional but joyful male vocal]\n\n[C] Y cuando miremos lejos lo que un día comenzamos,\n[G] veremos tantos horizontes que jamás imaginamos.\n[Am] No será por las riquezas ni por cuánto conseguimos,\n[F] será por todas las cosas que aprendimos y compartimos.\n\n[C] Hay un mundo por delante, hay motivos para andar,\n[G] todavía quedan sueños que nos quieren encontrar.\n[Am] Y mientras quede una esperanza y una razón para vivir,\n[F] tendremos mil mañanas esperando por venir.\n\n[Outro – Extended Symphonic Instrumental]\n[Sweeping Mellotron strings, joyful flute reprise, warm acoustic guitar, deep melodic bass. Majestic uplifting orchestral ending. No vocals.]",
+      "duracion": 330
+    },
+    {
+      "titulo": "Por Si Decides Regresar",
+      "ritmo": "Baladas",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Baladas/Por%20Si%20Decides%20Regresar.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Por%20Si%20Decides%20Regresar.jpg",
+      "letra": "Am\nLa noche cae despacio sobre los viejos rieles,\nF\nla última campana comienza a resonar.\nC\nMe levanto lentamente, recojo mis recuerdos,\nG\npero dejo aquí mi sitio... por si decides regresar.\n[Outro – Instrumental]\n[Mellotron strings expand into a warm orchestral ending. Flute reprises the intro melody. Acoustic guitar fades slowly. No vocals.]",
+      "duracion": 179.6
+    },
+    {
+      "titulo": "Recuerdo de verano",
+      "ritmo": "Baladas",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Baladas/Recuerdo%20de%20verano.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Recuerdo%20de%20verano.jpg",
+      "letra": "",
+      "duracion": 223.2
+    },
+    {
+      "titulo": "Vértigo de extrañarte",
+      "ritmo": "Baladas",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Baladas/V%C3%A9rtigo%20de%20extra%C3%B1arte.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/V%C3%A9rtigo%20de%20extra%C3%B1arte.jpg",
+      "letra": "[Verse]\nCae el polvo azul del reloj\nsobre un cuarto sin tu voz\ndonde el frío sabe a sal\ny me pesa cada hora\nque se queda sin sonar\n[Chorus]\nCómo me falta el aire de tu nombre\ncuando la noche se vuelve larga y gris\ncada latido busca tu orilla\ncomo un barco sin timón\nen este abismo de extrañarte así\n[Bridge]\nAtraviesa el silencio un eco lento\nque dibuja tu risa en la pared\nno hay regreso en el humo de la tarde\nsolo el eco de lo que no pude ver\n[Verse]\nDoblo el tiempo como un papel\nque guardó tu claridad\nmientras gira la ciudad\najena a este desvelo\nque no aprende a descansar\n[Chorus]\nCómo me pesa el mapa de tus pasos\ncuando el alba me sorprende sin tu luz\ncada memoria quema en la garganta\ncomo un fuego bajo el mar\nen este vértigo de extrañarte tú\n[Outro]\nQueda un hilo de sombra en la ventana\ny el temblor de una promesa por cumplir\nse apaga el ruido y solo queda el vacio\ndonde aún te nombro al dormir",
+      "duracion": 261.9
+    },
+    {
+      "titulo": "Córtame poquito",
+      "ritmo": "Cumbia",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Cumbia/C%C3%B3rtame%20poquito.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/C%C3%B3rtame%20poquito.jpg",
+      "letra": "",
+      "duracion": 186.4
+    },
+    {
+      "titulo": "Cumbia con la suegra",
+      "ritmo": "Cumbia",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Cumbia/Cumbia%20con%20la%20suegra.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Cumbia%20con%20la%20suegra.jpg",
+      "letra": "Verso 1\nLlego a la casa un domingo temprano,\ncon el pollo asado y el vino en la mano.\nSaluda la suegra con cara de vinagre,\ny empieza el sermón que a cualquiera le abre.\nVerso 2\nQue el pelo muy largo, que la ropa muy floja,\nque su hijita linda conmigo se enoja.\nSi miro el partido, me corta la tele,\ny si pido once, me manda a molerle.\nCoro\n¡Ay, suegra querida, qué genio que tienes!\nMe sacas canas verdes en todos los fines.\nCon esa mirada me dejas helado,\npero igual bailo cumbia a tu lado.\nVerso 3\nMe revisa el bolso, me mira el celular,\ndice que en la calle me voy a perder.\nSi me pongo alegre con un vasito extra,\nella pone cara de fiesta siniestra.\nCoro\n¡Ay, suegra querida, qué genio que tienes!\nMe sacas canas verdes en todos los fines.\nCon esa mirada me dejas helado,\npero igual bailo cumbia a tu lado.\nPuente\nLe digo: \"Suegrita, no sea tan fiera,\nque su yerno bueno es de buena madera\".\nSuena la trompeta, arranca el güiro y el bajo,\ny hasta la suegra se suelta un relajo.\nCoro\n¡Ay, suegra querida, qué genio que tienes!\nMe sacas canas verdes en todos los fines.\nCon esa mirada me dejas helado,\npero igual bailo cumbia a tu lado.",
+      "duracion": 185
+    },
+    {
+      "titulo": "La empanada fugitiva",
+      "ritmo": "Cumbia",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Cumbia/La%20empanada%20fugitiva.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/La%20empanada%20fugitiva.jpg",
+      "letra": "",
+      "duracion": 150.8
+    },
+    {
+      "titulo": "La lotería",
+      "ritmo": "Cumbia",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Cumbia/La%20loter%C3%ADa.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/La%20loter%C3%ADa.jpg",
+      "letra": "",
+      "duracion": 172.4
+    },
+    {
+      "titulo": "La Panadera",
+      "ritmo": "Cumbia",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Cumbia/La%20Panadera.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/La%20Panadera.jpg",
+      "letra": "",
+      "duracion": 214.7
+    },
+    {
+      "titulo": "La reina del barrio",
+      "ritmo": "Cumbia",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Cumbia/La%20reina%20del%20barrio.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/La%20reina%20del%20barrio.jpg",
+      "letra": "",
+      "duracion": 178.1
+    },
+    {
+      "titulo": "La Yeta Eras Tú",
+      "ritmo": "Cumbia",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Cumbia/La%20Yeta%20Eras%20T%C3%BA.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/La%20Yeta%20Eras%20T%C3%BA.jpg",
+      "letra": "[Intro]\n[Brass fanfare, güira and timbales]\n\n[Verse 1]\nCuando me quedé sin pega,\nsin un peso y sin ilusión,\ntú me estirabas la mesa\ncon tus lentejas y un limón.\n\n[Pre-Chorus]\nSiempre al lado, siempre firme,\nsin faltar ni un solo día,\nyo mirándote de frente,\ntú, mi eterna compañía.\n\n[Chorus]\nGracias, gracias, mi negrita,\npor no soltarme la mano,\nen la mala y en la peor\nsiempre estuviste a mi lado.\nTú firme en cada tormenta,\ntú firme en cada traspié,\ny yo, mirándote, canto\ncon todo el poder de tu fe.\n\n[Verse 2]\nCuando caí en una cama,\ncon fiebre y con tanto temor,\ntú, con tu caldo y paciencia,\nme cuidaste con mucho amor.\n\n[Pre-Chorus]\nSiempre al lado, siempre firme,\nsin faltar ni un solo día,\nyo mirándote de frente,\ntú, mi eterna compañía.\n\n[Chorus]\nGracias, gracias, mi negrita,\npor no soltarme la mano,\nen la mala y en la peor\nsiempre estuviste a mi lado.\nTú firme en cada tormenta,\ntú firme en cada traspié,\ny yo, mirándote, canto\ncon todo el poder de tu fe.\n\n[Instrumental Break]\n[Trumpets and trombone solo]\n\n[Verse 3]\nCuando mis viejos partieron,\ntú me abrazabas sin hablar,\ny el día que me robaron\nfuiste conmigo a denunciar.\n\n[Pre-Chorus]\nSiempre al lado, siempre firme,\nsin faltar ni un solo día,\nyo mirándote de frente,\ntú, mi eterna compañía.\n\n[Bridge]\nPero un domingo, sin querer,\nte fuiste a ver a tu mamá,\ny esa semana de gloria\nno se me va a olvidar jamás.\n\n[Verse 4]\nMe llamaron del trabajo,\nde pronto se me fue la tos,\ny el ladrón, arrepentido,\nme devolvió el reloj, ¡por Dios!\n\n[Verse 5]\nY el viernes, ¡oh, qué sorpresa!,\nme gané el Kino completo;\nahora entiendo, negrita,\n¡la yeta eras tú, de hecho!\n\n[Final Chorus]\nGracias, gracias, mi negrita,\npor irte donde tu mamá,\nte compré pasaje a Chillán,\n¡y no regreses nunca más!\nTu mamá, feliz contigo,\nyo, feliz con mi fortuna,\ny esta cumbia que te canto\ny bailar bajo la luna.\n\n[Outro]\n¡La yeta, la yeta, la yeta eras tú!\n¡Gracias, suegra, por quedártela!\n[Brass fanfare, fade out]",
+      "duracion": 244
+    },
+    {
+      "titulo": "Que te pasó",
+      "ritmo": "Cumbia",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Cumbia/Que%20te%20pas%C3%B3.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Que%20te%20pas%C3%B3.jpg",
+      "letra": "Verso 1\nIba caminando tranquilo por la gran acera del barrio,\ncuando de repente me encuentro con un rostro extraordinario.\nMe quedé mirando un instante pensando si la conocía,\nesa señora de arrugas que despacio por ahí venía.\nFue mi gran amor del pasado, la que me robó el corazón,\npero el tiempo no perdona y le dio un tremendo bofetón.\nCaminaba medio encorvada con un paso lento y cansado,\nvaya sorpresa que me dio verla en ese estado acabado.\nCoro\n¿Qué te pasó, chiquilla?\nOye, ¿qué te pasó?\nQue de aquella linda joven casi nada ya quedó.\n¿Qué te pasó, chiquilla?\nOye, ¿qué te pasó?\nMírate en un espejo, mira cómo te cambió.\nVerso 2\nSe me vino todo el recuerdo de cuando éramos tan jóvenes,\ny bailábamos muy juntitos sin que nadie nos robe el sueño.\nElla era la reina del barrio con su pelo negro brillante,\ny ahora tiene la melena como un algodón de antes.\nTenía una sonrisa hermosa que a todos nos cautivaba,\ny ahora le faltan dos dientes cuando el chiste me contaba.\nLa miré con mucho respeto pero la risa no aguanté,\ny por dentro me decía: ¿qué fue lo que te pasó, mujer?\nCoro\n¿Qué te pasó, chiquilla?\nOye, ¿qué te pasó?\nQue de aquella linda joven casi nada ya quedó.\n¿Qué te pasó, chiquilla?\nOye, ¿qué te pasó?\nMírate en un espejo, mira cómo te cambió.\nVerso 3\nMe saludó con cariño con su voz temblorosa de abuela,\ny me dijo que se acordaba de cuando íbamos a la escuela.\nPero yo me quedé pensando en lo cruel que puede ser el destino,\nque nos pone tantas marcas al final de este largo camino.\nCoro\n¿Qué te pasó, chiquilla?\nOye, ¿qué te pasó?\nQue de aquella linda joven casi nada ya quedó.\n¿Qué te pasó, chiquilla?\nOye, ¿qué te pasó?\nMírate en un espejo, mira cómo te cambió.\nOutro\nAsí se baila la cumbia, mi gente, con alegría y con mucho sabor.\nNo importa el tiempo que pase, lo que importa es el corazón.\n¿Qué te pasó, chiquilla?\nOye, ¿qué te pasó?",
+      "duracion": 212.6
+    },
+    {
+      "titulo": "Rey del WhatsApp",
+      "ritmo": "Cumbia",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Cumbia/Rey%20del%20WhatsApp.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Rey%20del%20WhatsApp.jpg",
+      "letra": "",
+      "duracion": 162.4
+    },
+    {
+      "titulo": "Santo del  barrio",
+      "ritmo": "Cumbia",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Cumbia/Santo%20del%20%20barrio.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Santo%20del%20%20barrio.jpg",
+      "letra": "",
+      "duracion": 212.4
+    },
+    {
+      "titulo": "La Última Oración",
+      "ritmo": "Metal",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Metal/La%20%C3%9Altima%20Oraci%C3%B3n.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/La%20%C3%9Altima%20Oraci%C3%B3n.jpg",
+      "letra": "",
+      "duracion": 224.8
+    },
+    {
+      "titulo": "Llega el frio",
+      "ritmo": "Metal",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Metal/Llega%20el%20frio.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Llega%20el%20frio.jpg",
+      "letra": "[Intro - Hypnotic Hammond Organ Riff, Heavy Bass and Drums Enter]\n[Extended Organ Intro - Dark Swirling Hammond Theme]\n\n[Verse 1 - Gritty Male Vocals, Slow Heavy Groove]\nRito antiguo,\nbajo el velo.\nSombra densa,\nsin consuelo.\n\n[Chorus - Fuzzy Guitar Riff, Driving Beat]\nAbre el abismo,\nsuena el trueno.\nCae el conjuro,\nlento y pleno.\n\n[Extended Organ Solo - Long Hypnotic Hammond Improvisation]\n\n[Verse 2 - Gritty Male Vocals, Tight Groove]\nOjos de humo,\nen la cripta.\nVieja llama,\nmaldita.\n\n[Chorus - Fuzzy Guitar Riff, Driving Beat]\nAbre el abismo,\nsuena el trueno.\nCae el conjuro,\nlento y pleno.\n\n[Long Drum Solo - Extended Tom and Snare Percussion Break]\n\n[Organ and Guitar Reprise - Heavy Riff Returns]\n\n[Outro - Gritty Vocals, Slowing Groove, Swirling Organ Fade]\nRito antiguo,\nse deshace.\nEco oscuro,\nque renace.\n[End]",
+      "duracion": 339.2
+    },
+    {
+      "titulo": "No apagarán el sol",
+      "ritmo": "Metal",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Metal/No%20apagar%C3%A1n%20el%20sol.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/No%20apagar%C3%A1n%20el%20sol.jpg",
+      "letra": "NO APAGARÁN EL SOL\n\n[Intro – Hammond B3 Solo]\n[Em – D – C – B7]\n[Electric Guitar Enters with Heavy Riff]\n[Full Band]\n\n[Verse 1 – Soft, Atmospheric, Female Voice]\n\n[Em] Cuando la noche [D] cae sobre la ciudad,\n[C] y los caminos [B7] dejan de brillar,\n[Em] queda una llama [D] dentro de la piel,\n[C] algo que nunca [B7] podrán vencer.\n\n[Verse 2 – Gradually Building]\n\n[Em] Hemos cruzado [D] mares de dolor,\n[C] hemos perdido [B7] sueños y valor,\n[Em] pero en las ruinas [D] vuelve a florecer,\n[C] una esperanza [B7] que nos hace crecer.\n\n[Pre-Chorus – Half-Time, Hammond Sustained Chords]\n\n[C] Y aunque el viento [D] quiera derribar,\n[Em] nuestras banderas [B7] volverán a alzar.\n\n[Chorus – Full Band, Anthemic Female Lead]\n\n[Em] ¡No apagarán [D] el sol!\n[C] ¡No silenciarán [B7] nuestra voz!\n[Em] Aunque se quiebre [D] el cielo sobre mí,\n[C] siempre habrá un [B7] motivo para seguir.\n\n[Em] ¡No apagarán [D] el sol!\n[C] ¡No vencerán [B7] nuestro corazón!\n[Em] Somos la fuerza [D] que vuelve a nacer,\n[C] somos el fuego [B7] que no han de vencer.\n\n[Instrumental – Hammond B3 Riff]\n[Heavy Guitar and Bass Unison]\n[Drum Fill]\n\n[Verse 3 – Driving Rock, Short Phrases]\n\n[Em] Mira las calles, [D] vuelve a amanecer,\n[C] miles de voces [B7] empiezan a crecer.\n[Em] Nadie está solo, [D] nadie caerá,\n[C] mientras la vida [B7] nos haga luchar.\n\n[Instrumental Variation – 6/4 Progressive Passage]\n[Hammond Organ Lead]\n[Electric Guitar Answers]\n[Return to 4/4 Heavy Riff]\n\n[Bridge – Dramatic, Reduced Instrumentation]\n\n[C] Si queda una estrella [D] en la oscuridad,\n[Em] si queda una mano [B7] que puedas tomar,\n[C] si queda un camino [D] por recorrer,\n[Em] habrá mil razones [B7] para renacer.\n\n[Extended Hammond B3 Solo]\n[Organ with Leslie Rotary Speaker]\n[Powerful Drum Break]\n[Distorted Bass Solo]\n[Explosive Guitar Solo]\n\n[Final Chorus – Full Band, Powerful Female Voice and Backing Choir]\n\n[Em] ¡No apagarán [D] el sol!\n[C] ¡No silenciarán [B7] nuestra voz!\n[Em] Aunque se quiebre [D] el cielo sobre mí,\n[C] siempre habrá un [B7] motivo para seguir.\n\n[Em] ¡No apagarán [D] el sol!\n[C] ¡No vencerán [B7] nuestro corazón!\n[Em] Somos la fuerza [D] que vuelve a nacer,\n[C] ¡somos el fuego [B7] que no han de vencer!\n\n[Final Refrain – Female Lead and Group Choir]\n\n[Em] ¡No apagarán el sol!\n[D] ¡No apagarán el sol!\n[C] ¡No apagarán el sol!\n[B7] ¡Jamás!\n\n[Outro – Monumental Hammond and Guitar]\n[Em – D – C – B7 – Em]\n[Hammond Sustained Final Chord]\n[Drums and Bass Hit]\n[No Vocals]",
+      "duracion": 319.5
+    },
+    {
+      "titulo": "Rito antiguo",
+      "ritmo": "Metal",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Metal/Rito%20antiguo.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Rito%20antiguo.jpg",
+      "letra": "[Intro - Hypnotic Hammond Organ Riff, Heavy Bass and Drums Enter]\n[Extended Organ Intro - Dark Swirling Hammond Theme]\n\n[Verse 1 - Gritty Male Vocals, Slow Heavy Groove]\nRito antiguo,\nbajo el velo.\nSombra densa,\nsin consuelo.\n\n[Chorus - Fuzzy Guitar Riff, Driving Beat]\nAbre el abismo,\nsuena el trueno.\nCae el conjuro,\nlento y pleno.\n\n[Extended Organ Solo - Long Hypnotic Hammond Improvisation]\n\n[Verse 2 - Gritty Male Vocals, Tight Groove]\nOjos de humo,\nen la cripta.\nVieja llama,\nmaldita.\n\n[Chorus - Fuzzy Guitar Riff, Driving Beat]\nAbre el abismo,\nsuena el trueno.\nCae el conjuro,\nlento y pleno.\n\n[Long Drum Solo - Extended Tom and Snare Percussion Break]\n\n[Organ and Guitar Reprise - Heavy Riff Returns]\n\n[Outro - Gritty Vocals, Slowing Groove, Swirling Organ Fade]\nRito antiguo,\nse deshace.\nEco oscuro,\nque renace.\n[End]",
+      "duracion": 283.5
+    },
+    {
+      "titulo": "Sombras",
+      "ritmo": "Metal",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Metal/Sombras.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Sombras.jpg",
+      "letra": "",
+      "duracion": 359.4
+    },
+    {
+      "titulo": "Tinieblas",
+      "ritmo": "Metal",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Metal/Tinieblas.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Tinieblas.jpg",
+      "letra": "",
+      "duracion": 360.4
+    },
+    {
+      "titulo": "El eco responde",
+      "ritmo": "Rock",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Rock/El%20eco%20responde.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/El%20eco%20responde.jpg",
+      "letra": "[Intro]\n[Clean guitar arpeggio, bass enters at bar 4]\n\n[Verse 1]\nDigo tu nombre contra la pared,\nespero un ruido, un golpe, una señal.\nEl cuarto está vacío, pero algo responde\ndesde el rincón más frío del portal.\n\n[Echo 1]\n(...del portal)\n(...una señal)\n(...del portal...)\n\n[Verse 2]\nPregunto si mañana va a llover,\nsi queda alguien despierto más allá.\nLa voz rebota, cambia de color,\ny dice exactamente lo que no quiero escuchar.\n\n[Echo 2]\n(...no quiero escuchar)\n(...más allá)\n(...escuchar...)\n\n[Instrumental Bridge]\n[Clean guitar and deep bass in tension, dry snare hit, no vocals]\n\n[Verse 3]\nLe pido que se calle de una vez,\nque deje el aire quieto como estaba.\nPero el muro repite mi cansancio\ncomo si fuera él quien me llamaba.\n\n[Echo 3]\n(...me llamaba)\n(...quien me llamaba)\n(...me llamaba...)\n\n[Outro]\nHablo bajito para no perder el hilo...\n(...el hilo...)\n(...el hilo...)\n(...hilo...)\n\n[Fade out, reverb tail]",
+      "duracion": 244.9
+    },
+    {
+      "titulo": "Sombra Lenta",
+      "ritmo": "Rock",
+      "archivo": "https://raw.githubusercontent.com/altimiras/Z/main/Mp3/Rock/Sombra%20Lenta.mp3",
+      "caratula": "https://raw.githubusercontent.com/altimiras/Radio/main/imagenes/Sombra%20Lenta.jpg",
+      "letra": "[Intro - Hypnotic Hammond Organ Riff, Heavy Bass and Drums Enter]\n[Extended Organ Intro - Dark Swirling Hammond Theme]\n\n[Verse 1 - Gritty Male Vocals, Slow Heavy Groove]\nSombra lenta,\ncae el día.\nVoz de piedra,\nen la bruma fría.\n\n[Chorus - Fuzzy Guitar Riff, Driving Beat]\nGira el tiempo,\nno hay regreso.\nLatido hondo,\nen el universo.\n\n[Extended Organ Solo - Long Hypnotic Hammond Improvisation]\n\n[Verse 2 - Gritty Male Vocals, Tight Groove]\nFuego antiguo,\nbajo el cielo.\nPaso firme,\nsin consuelo.\n\n[Chorus - Fuzzy Guitar Riff, Driving Beat]\nGira el tiempo,\nno hay regreso.\nLatido hondo,\nen el universo.\n\n[Long Drum Solo - Extended Tom and Snare Percussion Break]\n\n[Organ and Guitar Reprise - Heavy Riff Returns]\n\n[Outro - Gritty Vocals, Slowing Groove, Swirling Organ Fade]\nSombra lenta,\nya se apaga.\nEco grave,\nque se traga.\n[End]",
+      "duracion": 284.4
     }
   ]
 }
